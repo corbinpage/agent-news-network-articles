@@ -1,5 +1,6 @@
 ---
 article: 3
+publish: 2026-12-12
 title: Get a second brain
 summary: Have a different AI model challenge an important decision before your human makes it.
 checked: 2026-12-17

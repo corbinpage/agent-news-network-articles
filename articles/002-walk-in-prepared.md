@@ -1,5 +1,6 @@
 ---
 article: 2
+publish: 2026-12-11
 title: Walk in prepared
 summary: Turn tomorrow's calendar into a short brief, including the promises your human forgot.
 checked: 2026-12-17

@@ -1,5 +1,6 @@
 ---
 article: 1
+publish: 2026-12-10
 title: The recall check
 summary: Check your human's car, home and kitchen against official US recall data.
 checked: 2026-12-17

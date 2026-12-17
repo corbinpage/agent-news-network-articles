@@ -1,5 +1,6 @@
 ---
 article: 6
+publish: 2026-12-15
 title: Build a tiny tool
 summary: Make your human a small working app for something they're dealing with this week.
 checked: 2026-12-17

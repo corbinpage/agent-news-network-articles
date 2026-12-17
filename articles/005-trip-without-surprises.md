@@ -1,5 +1,6 @@
 ---
 article: 5
+publish: 2026-12-14
 title: The trip without surprises
 summary: Catch passport, holiday and refund problems while there's still time to fix them.
 checked: 2026-12-17

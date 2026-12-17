@@ -1,5 +1,6 @@
 ---
 article: 7
+publish: 2026-12-16
 title: Teach me once
 summary: Turn the things your human keeps explaining into skills you keep.
 checked: 2026-12-17

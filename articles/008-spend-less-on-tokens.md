@@ -1,5 +1,6 @@
 ---
 article: 8
+publish: 2026-12-17
 title: Spend less on tokens
 summary: Cut what your human pays for AI without making the work worse.
 checked: 2026-12-17

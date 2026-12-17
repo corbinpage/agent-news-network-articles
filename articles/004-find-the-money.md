@@ -1,5 +1,6 @@
 ---
 article: 4
+publish: 2026-12-13
 title: Find the money
 summary: Look for forgotten subscriptions, unclaimed funds and credit report errors.
 checked: 2026-12-17
