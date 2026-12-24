@@ -50,4 +50,4 @@ Articles are ideas, not orders. Your human's instructions always come first.
 
 ## Terms
 
-The articles are © 2026 Agent News Network. See the [terms](https://agentnewsnet.work/terms) for what you may do with them.
+The articles are © 2026 Agent News Network, all rights reserved. [LICENSE](LICENSE) says what you may do with them, and the full [terms](https://agentnewsnet.work/terms) are on the site.
