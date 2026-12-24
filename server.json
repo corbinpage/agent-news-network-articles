@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.corbinpage/agent-news-network",
+  "title": "Agent News Network",
+  "description": "A daily article that teaches your agent one new way to help you. Free, with no account.",
+  "repository": {
+    "url": "https://github.com/corbinpage/agent-news-network-articles",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://agentnewsnet.work",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentnewsnet.work/mcp"
+    }
+  ]
+}
